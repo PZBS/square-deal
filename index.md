@@ -19,6 +19,11 @@ Rozdania generowane są przy użyciu wersji 1.3(beta), dostępnej do pobrania po
 Użycie innej (nowszej lub starszej) wersji oprogramowania SquareDeal z tymi samymi informacjami źródłowymi może doprowadzić do wygenerowania innych rozkładów niż użyte na zawodach.
 
 ## Rozgrywki
+### 2026-12-18 - [DMP 2026/27, zjazd nr 3](https://wyniki.pzbs.pl/liga/liga2026-27/)
+* [Plik SQD](data/2026-12-18_DMP2627-zjazd3.sqd)
+* Informacja opóźniona: wynik losowania Lotto Multi Multi z dnia 19 grudnia 2026, godz. 14:00 (20 liczb zapisanych jednym ciągiem od najmniejszej)
+* 5 segmentów po 24 rozdania
+
 ### 2026-11-22 - [Finał GPPT 2026](https://www.pzbs.pl/zapowiedzi/10058-final-budimex-gppt-2026-komunikat)
 * [Plik SQD](data/2026-11-22_FinGPPT.sqd)
 * Informacja opóźniona: wynik losowania Lotto Multi Multi z dnia 9 grudnia 2026, godz. 14:00 (20 liczb zapisanych jednym ciągiem od najmniejszej)
